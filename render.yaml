@@ -1,0 +1,11 @@
+# One-click Render Blueprint so GitHub repos deploy with Node.js backend + live Gemini AI automatically
+services:
+  - type: web
+    name: cancer-awareness-ai-assistant
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false

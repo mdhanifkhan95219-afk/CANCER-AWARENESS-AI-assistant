@@ -1,0 +1,6 @@
+{
+  "name": "Cancer Awareness AI Assistant",
+  "description": "A Class 12 CBSE Artificial Intelligence educational website providing reliable cancer awareness, terminology simplifier, and a Gemini-powered medical knowledge chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
